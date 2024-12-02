@@ -19,7 +19,7 @@ Then you need to define the component sitemap, e.g.
 <ul><?php get_i18n_navigation('index',0,99,I18N_SHOW_PAGES); ?></ul>
 ```
 
-This will display a sitemap on the page (uses the [I18N Plugin](http://web.archive.org/web/20221207200522/http://mvlcek.bplaced.net/get-simple/multi-level-navigation/)).
+This will display a sitemap on the page (uses the **I18N Plugin**).
 
 You can also pass parameters to the component, which the component can then access via the global variable $args.
 
